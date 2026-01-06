@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo | Portifólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particulas"></div>
+    <Nav class="navegacao">
+       <ul class="menu">
+        <li>
+            <a href="#Inicio" class="menu-link">
+                Início
+            </a>
+        </li>
+        <li>
+            <a href="#sobre"class="menu-link">
+                sobre
+            </a>
+        </li>
+        <li>
+            <a href="#projetos"class="menu-link">
+                Projetos
+            </a>
+        </li>
+        <li>
+            <a href="#contatos"class="menu-link">
+                Contatos 
+            </a>
+        </li>
+       </ul>
+    </Nav>
+    <main id="Inicio" class="cabecalho">
+        <div>
+            <img src="img/profile-pic (2).png" alt="Foto do Ricardo Rodrigues" class="foto-perfil">
+            <h1 >Ricardo Rodrigues  da Silva </h1>
+            <p class="cabecalho-sub-titulo">Desenvolvedor Front end | Analista Q.A</p>
+        </div>
+    </main>
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Sou profissional em transição de carreira para tecnologia, atuando como Desenvolvedor Júnior e QA. Possuo conhecimentos em HTML, CSS, JavaScript, Java, SQL, além de testes manuais e automatizados com JUnit e Cucumber.
+
+                    Tenho foco em qualidade de software, organização, atenção aos detalhes e cumprimento de prazos. Atuo em projetos simples e intermediários, sempre buscando entregar soluções funcionais e bem estruturadas.
+
+                    ? Posso ajudar com:
+
+                    Criação e ajustes em HTML, CSS e JavaScript
+
+                    Testes manuais e casos de teste
+
+                    Testes automatizados (nível júnior)
+
+                    Correções simples em código
+
+                    Consultas e validações em SQL
+
+                    Sou dedicado, comunicativo e aberto a novos desafios. Estou disponível para projetos freelancers e demandas pontuais.
+             </p>
+        </div>
+    </section>
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulos">Meus projetos</h2>
+        <div class="projetos-caixa">
+            
+            <div class="projetos-card">
+                <img src="img/loja de carros.jpg" alt="Loja de carros" class="projetos-imagem">
+                <div class="caixa-texto-projetos">
+                <h3 class="info-projetos"> Loja de Carros</h3>
+                <p class="paragrafo-projetos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis modi sint veritatis ipsam ad doloremque. Suscipit, non ipsum? Enim reiciendis eum quibusdam error mollitia libero possimus deleniti quasi minus dolorum!</p>  
+                 </div>   
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/biblioteca.jpg" alt="Biblioteca" class="projetos-imagem">
+                <div class="caixa-texto-projetos">
+                <h3>Bliobioteca </h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt officia architecto cum omnis distinctio veniam repellendus, sapiente impedit quasi autem est! Deleniti dolorem error non sed! Modi ab deserunt dolorem?</p>    
+                </div>    
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/barbearia" alt="Barbearia" class="projetos-imagem">
+                <div class="caixa-texto-projetos"> 
+                <h3>Barbearia</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio labore doloribus placeat culpa rem, dicta omnis accusamus asperiores ipsa velit, reprehenderit voluptatem cumque error deserunt rerum dolorem quod earum. Voluptate.</p>      
+                </div>   
+            </div>
+        </div>
+    </section>
+
+    <section class="contatos" id="contatos">
+        <h2 class="contatos-titulo"> Entre em contato </h2>
+        <form class="formulario-contato" id="formulario-contato" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form"> 
+                <textarea class="campo-form" placeholder="Digite sua mensagem" rows="6" id="mensagem"></textarea>
+            </div>
+            <button type="submit" class="botao-form">Enviar para WhatSap</button>
+        </form>
+    </section>
+
+ <script src="script.js"></script>
+
+</body>
+</html>
